@@ -22,7 +22,7 @@
     "type": "git",
     "url": "https://github.com/jimaldon/openwebui-omnibox.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "typescript": "7.0.2",
     "vitest": "5.0.1",

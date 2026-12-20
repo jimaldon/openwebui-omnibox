@@ -2,6 +2,8 @@
 
 A browser extension that lets you quickly search your OpenWebUI instance directly from the address bar. Available for **Chrome** and **Firefox**.
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 <div align="center">
 
 <p align="center">
@@ -219,7 +221,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): permissive MIT-style
+terms for everyone except Anthropic, PBC and its affiliates. This is a source-available license,
+not OSI-approved open source.
 
 ## Acknowledgments
 
